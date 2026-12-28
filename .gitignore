@@ -1,8 +1,11 @@
 node_modules/
 .env
 .env.*
-!.env.example
 dist/
 build/
 *.log
 .DS_Store
+
+*[Aa][Pp][Ii]_[Kk][Ee][Yy]*
+*[Aa][Pp][Ii]-[Kk][Ee][Yy]*
+*[Aa][Pp][Ii][Kk][Ee][Yy]*
